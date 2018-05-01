@@ -1,3 +1,14 @@
+## Meeting for roadmap (28/4/2018)
+
+### ML implementation side
+* What are some approximate future deadlines?
+* What criteria will we use to decide when an algorithm is good enough to start using in production?
+
+### Server implementation side
+
+* What metrics should we log?
+* What trends should we measure?
+
 ## Overall integration plan (27/4/2018)
 
 ![Whiteboard picture](images/meeting_27_4_2018.png)
