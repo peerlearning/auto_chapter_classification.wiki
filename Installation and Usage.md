@@ -3,7 +3,7 @@
 This page should give you some basic guidelines about how to get started.
 
 * Install Python 3 (3.6.5): **Don't install Anaconda** or whatever. Theoretically, Anaconda gives you many advantages, but in practice it leads to lots of conflicts with differing python versions. Install Python 3 on your system. On mac, I keep the installation of Python 3 separate from 2 because that's what the system uses. Maybe you'll have to do that too.
-
+* Install [Jupyter](https://jupyter.readthedocs.io/en/latest/install.html#id4) (notebook frontend), `ipython` (nice interactive python shell)
 * Once python is installed, you can use the following to install packages.
 ```
 sudo pip install PACKAGE_NAME
